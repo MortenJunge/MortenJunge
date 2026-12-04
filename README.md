@@ -15,7 +15,7 @@ I build AI-powered tools and small products that make everyday operations calmer
 
 ## About the code
 
-Stabschef.dk is open source. The other products are developed in private repositories because they are meant to be sold as products.
+Stabschef.dk is open source. The other products live in private repositories because they are not yet ready to be public.
 
 I build with the help of Grok Build.
 
